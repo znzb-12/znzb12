@@ -65,7 +65,6 @@ void MX_FREERTOS_Init(void);
 
 /* Private user code ---------------------------------------------------------*/
 /* USER CODE BEGIN 0 */
-char vofa_tx[100];
 /* USER CODE END 0 */
 
 /**
@@ -121,27 +120,13 @@ int main(void)
   /* We should never get here as control is now taken by the scheduler */
   /* Infinite loop */
   /* USER CODE BEGIN WHILE */
-  // LED_Set();
-  // if (Dianji_Init() != HAL_OK)
-  // {
-  //   Error_Handler();
-  // }
-  // HAL_Delay(1500);
-  // if (Dianji_Start() != HAL_OK)
-  // {
-  //   Error_Handler();
-  // }
   while (1)
   {
     /* USER CODE END WHILE */
 
     /* USER CODE BEGIN 3 */
-    //Dianji_TestPositionSequence();
-    // sprintf(vofa_tx,":%.4f,%.4f,%.4f\n",ax,ay,az);
-    // HAL_UART_Transmit(&huart1,vofa_tx,100,1000);
-    // HAL_Delay(100);
     //USB_CDC_Send((const uint8_t *)"hello\r\n", 7U);
-    // printf("hello"); // 注�?:这段 while(1) 在 osKernelStart() 之�?�,是死代�?,执行�?到!
+
   }
 
   /* USER CODE END 3 */

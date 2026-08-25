@@ -26,15 +26,15 @@
                 "isDefault": false,
             },
         },
-        {
-            "label": "download jlink", // 要使用此任务,需添加jlink的环境变量
-            "type": "shell",
-            "command": "mingw32-make download_jlink", // "mingw32-make -j24 ; mingw32-make download_dap"
-            "group": {
-                "kind": "build",
-                "isDefault": false,
-            }
-        },
+        // {
+        //     "label": "download jlink", // 要使用此任务,需添加jlink的环境变量
+        //     "type": "shell",
+        //     "command": "mingw32-make download_jlink", // "mingw32-make -j24 ; mingw32-make download_dap"
+        //     "group": {
+        //         "kind": "build",
+        //         "isDefault": false,
+        //     }
+        // },
         // {
         //     "label": "rtt log", // 查看 SEGGER RTT 日志(需先 F5 启动 DAPlink 调试并让程序运行)
         //     "type": "shell",
@@ -47,11 +47,11 @@
             "command": "powershell -NoProfile -ExecutionPolicy Bypass -File tools/rtt_print.ps1",
             "problemMatcher": []
         },
-        {
-            "label": "rtt stop", // 停掉残留的 OpenOCD(F5 调试或重新烧录前如果端口被占用,先运行本任务)
-            "type": "shell",
-            "command": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"Stop-Process -Name openocd -Force -ErrorAction SilentlyContinue\"",
-            "problemMatcher": []
-        }
+        // {
+        //     "label": "rtt stop", // 停掉残留的 OpenOCD(F5 调试或重新烧录前如果端口被占用,先运行本任务)
+        //     "type": "shell",
+        //     "command": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"Stop-Process -Name openocd -Force -ErrorAction SilentlyContinue\"",
+        //     "problemMatcher": []
+        // }
     ]
 }
