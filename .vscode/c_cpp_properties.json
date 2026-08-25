@@ -1,0 +1,52 @@
+{
+    "configurations": [
+        {
+            "name": "STM32",
+            "includePath": [
+                "${workspaceFolder}/Core/Inc",
+                "${workspaceFolder}/User/Core/Inc",
+                "${workspaceFolder}/Drivers/CMSIS/Device/ST/STM32H7xx/Include",
+                "${workspaceFolder}/Drivers/CMSIS/Include",
+                "${workspaceFolder}/Drivers/STM32H7xx_HAL_Driver/Inc",
+                "${workspaceFolder}/Drivers/STM32H7xx_HAL_Driver/Inc/Legacy",
+                "${workspaceFolder}/USB_DEVICE/App",
+                "${workspaceFolder}/USB_DEVICE/Target",
+                "${workspaceFolder}/Middlewares/ST/STM32_USB_Device_Library/Core/Inc",
+                "${workspaceFolder}/Middlewares/ST/STM32_USB_Device_Library/Class/CDC/Inc",
+                "${workspaceFolder}/Middlewares/Third_Party/SEGGER/Config",
+                "${workspaceFolder}/Middlewares/Third_Party/SEGGER/RTT",
+                "${workspaceFolder}/Middlewares/ST/ARM/DSP/Inc",
+                "${workspaceFolder}/bsp/can",
+                "${workspaceFolder}/bsp/spi",
+                "${workspaceFolder}/bsp/log",
+                "${workspaceFolder}/bsp/dwt",
+                "${workspaceFolder}/modules",
+                "${workspaceFolder}/modules/algorithm",
+                "${workspaceFolder}/modules/daemon",
+                "${workspaceFolder}/modules/motor",
+                "${workspaceFolder}/modules/imu",
+                "${workspaceFolder}/modules/key",
+                "${workspaceFolder}/modules/led",
+                "${workspaceFolder}/modules/motor/DJImotor",
+                "${workspaceFolder}/modules/motor/DMmotor",
+                "${workspaceFolder}/modules/message_center",
+                "${workspaceFolder}/application",
+                "${workspaceFolder}/application/cmd",
+                "${workspaceFolder}/application/gimbal",
+                "${workspaceFolder}/Middlewares/Third_Party/FreeRTOS/Source/include",
+                "${workspaceFolder}/Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2",
+                "${workspaceFolder}/Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F"
+            ],
+            "defines": [
+                "STM32H723xx",
+                "USE_HAL_DRIVER"
+            ],
+            "compilerPath": "D:/STM_FILE/chain/gcc-arm-none-eabi-10.3-2021.10-win32/gcc-arm-none-eabi-10.3-2021.10/bin/arm-none-eabi-gcc.exe",
+            "configurationProvider": "ms-vscode.makefile-tools",
+            "cStandard": "c17",
+            "cppStandard": "gnu++17",
+            "intelliSenseMode": "windows-gcc-arm"
+        }
+    ],
+    "version": 4
+}

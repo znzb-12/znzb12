@@ -1,0 +1,11 @@
+# 构建产物(27MB,不入库)
+build/
+
+# CubeMX regen 破坏修复器与手工修复的备份
+Makefile.regen.bak
+Makefile.bak
+Makefile.broken.bak
+Makefile.trunc.bak
+
+# RTT/OpenOCD 工具日志
+tools/*.log
