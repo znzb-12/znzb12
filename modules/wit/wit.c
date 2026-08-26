@@ -121,7 +121,7 @@ static void WIT_ParseFrame(void)
 {
     int16_t yaw_raw = (int16_t)(((int16_t)wit_rxbuf[7] << 8) | wit_rxbuf[6]);
     float yaw = (float)yaw_raw * WIT_YAW_SCALE;
-    wit_data.yaw_deg = yaw;
+    wit_data.yaw_deg = yaw + 180.0f;
 
     if (!wit_first_frame)
     {
