@@ -11,12 +11,12 @@
                 "isDefault": true
             }
         },
-        {
-            "label": "build+download", // 编译+烧录二合一,快捷键 Ctrl+N;编译失败时不会烧录
-            "type": "shell",
-            "command": "cmd /c \"make -j6 && make download_dap\"",
-            "problemMatcher": []
-        },
+        // {
+        //     "label": "build+download", // 编译+烧录二合一,快捷键 Ctrl+N;编译失败时不会烧录
+        //     "type": "shell",
+        //     "command": "cmd /c \"make -j6 && make download_dap\"",
+        //     "problemMatcher": []
+        // },
         {
             "label": "download dap",
             "type": "shell", // 如果希望在下载前编译,可以把command换成下面的命令
